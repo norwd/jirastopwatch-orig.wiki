@@ -68,7 +68,7 @@ Control remaining estimates.
 
 [Jira StopWatch tutorial] from [Carsten Gehling] on [Vimeo].
 
-## License
+# License
 
 [Apache License Version 2.0] - please read [LICENSE.md]
 
@@ -76,7 +76,7 @@ Control remaining estimates.
 
 Jira StopWatch is charityware. If you like the product, [please consider donating to Autism Speaks][autism-speaks-site].
 
-## Get involved!
+# Get involved!
 
 Get the source code at [Github][jirastopwatch-repo].
 Pull requests are more than welcome!
@@ -84,8 +84,8 @@ Pull requests are more than welcome!
 Bug reports, feature requests etc. are welcome.
 Please use [Github][jirastopwatch-repo] for this.
 
-© 2023 Y. Meyer-Norwood
-© 2020 Dan Tulloh
+* © 2023 Y. Meyer-Norwood
+* © 2020 Dan Tulloh
 
 <!-- LINKS -->
 
