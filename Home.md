@@ -2,7 +2,7 @@
 
 This is the new home of the documentation previously hosted on http://jirastopwatch.com, which is sadly no longer maintained.
 
-## ![jirastopwatch-logo] Jira StopWatch
+# ![jirastopwatch-logo] Jira StopWatch
 
 > Not *more* timetracking... <br/>just *easier* timetracking.
 
@@ -19,7 +19,7 @@ If you like the product, [please consider donating to Autism Speaks][autism-spea
 
 ![jirastopwatch-img1]
 
-### Track multiple Jira issues
+## Track multiple Jira issues
 
 Quickly add/remove as many time-tracking slots you want available.
 Time is reported in Jira time-logging format (eg. 2h 31m).
@@ -27,14 +27,14 @@ Jira issue keys are saved on program exit - including time tracking state.
 
 ![jirastopwatch-img2]
 
-### Easy issue selection
+## Easy issue selection
 
 Switch between all your favorite JQL filters.
 Select issue keys from list of available issues, based on JQL filter, or simply copy/paste Jira urls to automatically extract issue key.
 
 ![jirastopwatch-img3]
 
-### Easy worklog posting
+## Easy worklog posting
 
 Posting spent time into Jira as a worklog with comment.
 Worklog comments can be saved with timestamp for later posting.
