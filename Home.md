@@ -78,9 +78,11 @@ Jira StopWatch is charityware. If you like the product, [please consider donatin
 
 ## Get involved!
 
-Get the source code at [Github][jirastopwatch-repo]. Pull requests are more than welcome!
+Get the source code at [Github][jirastopwatch-repo].
+Pull requests are more than welcome!
 
-Bug reports, feature requests etc. are welcome. Please use [Github][jirastopwatch-repo] for this.
+Bug reports, feature requests etc. are welcome.
+Please use [Github][jirastopwatch-repo] for this.
 
 © 2023 Y. Meyer-Norwood
 © 2020 Dan Tulloh
